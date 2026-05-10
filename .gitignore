@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+.env
+.DS_Store
+scripts/_run_now.py
+run_eval.py
+
+# Training outputs (Colab notebook)
+grpo_outputs/
+*.tmp
+

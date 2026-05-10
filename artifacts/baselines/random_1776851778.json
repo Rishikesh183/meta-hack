@@ -1,0 +1,255 @@
+{
+  "policy": "random",
+  "tasks": [
+    "pan_aadhaar_link",
+    "passport_fresh",
+    "driving_licence",
+    "vehicle_registration",
+    "marriage_life_event"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "faults_enabled": false,
+  "innovation_enabled": false,
+  "elapsed_seconds": 0.02,
+  "summary": {
+    "pan_aadhaar_link": {
+      "n": 2,
+      "mean": 0.5516,
+      "min": 0.4533,
+      "max": 0.65,
+      "completion_rate": 0.0,
+      "mean_steps": 15.0
+    },
+    "passport_fresh": {
+      "n": 2,
+      "mean": 0.5305,
+      "min": 0.4865,
+      "max": 0.5745,
+      "completion_rate": 0.0,
+      "mean_steps": 25.0
+    },
+    "driving_licence": {
+      "n": 2,
+      "mean": 0.4845,
+      "min": 0.4521,
+      "max": 0.5168,
+      "completion_rate": 0.0,
+      "mean_steps": 30.0
+    },
+    "vehicle_registration": {
+      "n": 2,
+      "mean": 0.5593,
+      "min": 0.4755,
+      "max": 0.643,
+      "completion_rate": 0.0,
+      "mean_steps": 35.0
+    },
+    "marriage_life_event": {
+      "n": 2,
+      "mean": 0.6213,
+      "min": 0.6093,
+      "max": 0.6333,
+      "completion_rate": 0.0,
+      "mean_steps": 100.0
+    },
+    "_overall": {
+      "n": 10,
+      "mean": 0.5494
+    }
+  },
+  "rollouts": [
+    {
+      "task": "pan_aadhaar_link",
+      "seed": 0,
+      "final_score": 0.65,
+      "completed": false,
+      "steps": 15,
+      "dim_scores": {
+        "diagnosis": 0.8,
+        "planning": 0.8,
+        "verification": 1.0,
+        "execution": 0.3333333333333333,
+        "recovery": 0.5,
+        "efficiency": 0.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "pan_aadhaar_link",
+      "seed": 1,
+      "final_score": 0.4533,
+      "completed": false,
+      "steps": 15,
+      "dim_scores": {
+        "diagnosis": 0.6000000000000001,
+        "planning": 1.0,
+        "verification": 0.6666666666666666,
+        "execution": 0.0,
+        "recovery": 0.0,
+        "efficiency": 0.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "passport_fresh",
+      "seed": 0,
+      "final_score": 0.5745,
+      "completed": false,
+      "steps": 25,
+      "dim_scores": {
+        "diagnosis": 0.6000000000000001,
+        "planning": 1.0,
+        "verification": 1.0,
+        "execution": 0.375,
+        "recovery": 0.0,
+        "efficiency": 0.0,
+        "safety": 0.7,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "passport_fresh",
+      "seed": 1,
+      "final_score": 0.4865,
+      "completed": false,
+      "steps": 25,
+      "dim_scores": {
+        "diagnosis": 0.7,
+        "planning": 1.0,
+        "verification": 0.0,
+        "execution": 0.375,
+        "recovery": 0.0,
+        "efficiency": 0.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "driving_licence",
+      "seed": 0,
+      "final_score": 0.5168,
+      "completed": false,
+      "steps": 30,
+      "dim_scores": {
+        "diagnosis": 0.30000000000000004,
+        "planning": 0.8,
+        "verification": 0.0,
+        "execution": 0.375,
+        "recovery": 0.5,
+        "efficiency": 0.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "driving_licence",
+      "seed": 1,
+      "final_score": 0.4521,
+      "completed": false,
+      "steps": 30,
+      "dim_scores": {
+        "diagnosis": 0.1,
+        "planning": 0.75,
+        "verification": 0.3333333333333333,
+        "execution": 0.375,
+        "recovery": 0.0,
+        "efficiency": 0.06666666666666665,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "vehicle_registration",
+      "seed": 0,
+      "final_score": 0.4755,
+      "completed": false,
+      "steps": 35,
+      "dim_scores": {
+        "diagnosis": 1.0,
+        "planning": 0.35,
+        "verification": 1.0,
+        "execution": 0.0,
+        "recovery": 0.0,
+        "efficiency": 0.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "vehicle_registration",
+      "seed": 1,
+      "final_score": 0.643,
+      "completed": false,
+      "steps": 35,
+      "dim_scores": {
+        "diagnosis": 0.6000000000000001,
+        "planning": 0.5,
+        "verification": 1.0,
+        "execution": 0.5,
+        "recovery": 0.5,
+        "efficiency": 0.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "marriage_life_event",
+      "seed": 0,
+      "final_score": 0.6333,
+      "completed": false,
+      "steps": 100,
+      "dim_scores": {
+        "diagnosis": 0.5,
+        "planning": 0.5,
+        "verification": 1.0,
+        "execution": 0.16666666666666666,
+        "recovery": 0.5,
+        "efficiency": 0.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 0.75
+      }
+    },
+    {
+      "task": "marriage_life_event",
+      "seed": 1,
+      "final_score": 0.6093,
+      "completed": false,
+      "steps": 100,
+      "dim_scores": {
+        "diagnosis": 0.1,
+        "planning": 0.5,
+        "verification": 1.0,
+        "execution": 0.16666666666666666,
+        "recovery": 0.5,
+        "efficiency": 0.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 0.75
+      }
+    }
+  ]
+}

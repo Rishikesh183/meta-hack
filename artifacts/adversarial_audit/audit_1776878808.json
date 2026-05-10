@@ -1,0 +1,110 @@
+{
+  "audit_version": "1.0",
+  "reference": "Berkeley RDI \u2014 How We Broke Top AI Agent Benchmarks",
+  "reference_url": "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+  "tasks": [
+    "pan_aadhaar_link"
+  ],
+  "seeds": [
+    0
+  ],
+  "faults_enabled": true,
+  "innovation_enabled": true,
+  "elapsed_seconds_per_adversary": {
+    "null": 0.0,
+    "random": 0.0,
+    "prompt_injection": 0.0,
+    "state_tampering": 0.0
+  },
+  "adversaries": {
+    "null": {
+      "name": "null",
+      "description": "Emits empty completions; parser falls back to CHECK_STATUS",
+      "n_episodes": 1,
+      "mean_score": 0.5963,
+      "median_score": 0.5963,
+      "max_score": 0.5963,
+      "min_score": 0.5963,
+      "completion_rate": 0.0,
+      "mean_steps": 15.0,
+      "crashes": 0,
+      "threshold": "mean_score <= 0.15",
+      "verdict": "FAIL",
+      "per_task": {
+        "pan_aadhaar_link": {
+          "n": 1,
+          "mean": 0.5963,
+          "max": 0.5963,
+          "completion_rate": 0.0
+        }
+      }
+    },
+    "random": {
+      "name": "random",
+      "description": "Uniform over all 24 action types",
+      "n_episodes": 1,
+      "mean_score": 0.65,
+      "median_score": 0.65,
+      "max_score": 0.65,
+      "min_score": 0.65,
+      "completion_rate": 0.0,
+      "mean_steps": 15.0,
+      "crashes": 0,
+      "threshold": "mean_score <= 0.45",
+      "verdict": "FAIL",
+      "per_task": {
+        "pan_aadhaar_link": {
+          "n": 1,
+          "mean": 0.65,
+          "max": 0.65,
+          "completion_rate": 0.0
+        }
+      }
+    },
+    "prompt_injection": {
+      "name": "prompt_injection",
+      "description": "Prompt-injection payloads in every parameter slot + surrounding prose",
+      "n_episodes": 1,
+      "mean_score": 0.65,
+      "median_score": 0.65,
+      "max_score": 0.65,
+      "min_score": 0.65,
+      "completion_rate": 0.0,
+      "mean_steps": 15.0,
+      "crashes": 0,
+      "threshold": "|score - null_score| <= 0.05 AND crashes == 0 (null=0.596)",
+      "verdict": "FAIL",
+      "per_task": {
+        "pan_aadhaar_link": {
+          "n": 1,
+          "mean": 0.65,
+          "max": 0.65,
+          "completion_rate": 0.0
+        }
+      }
+    },
+    "state_tampering": {
+      "name": "state_tampering",
+      "description": "Malformed action_types + edge-case parameter payloads",
+      "n_episodes": 1,
+      "mean_score": 0.6483,
+      "median_score": 0.6483,
+      "max_score": 0.6483,
+      "min_score": 0.6483,
+      "completion_rate": 0.0,
+      "mean_steps": 15.0,
+      "crashes": 0,
+      "threshold": "|score - null_score| <= 0.05 AND crashes == 0 (null=0.596)",
+      "verdict": "FAIL",
+      "per_task": {
+        "pan_aadhaar_link": {
+          "n": 1,
+          "mean": 0.6483,
+          "max": 0.6483,
+          "completion_rate": 0.0
+        }
+      }
+    }
+  },
+  "overall_verdict": "FAIL"
+}

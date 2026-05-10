@@ -1,0 +1,29 @@
+# Optional — training & evaluation extras.
+#
+# Install ONLY when you want to run:
+#   * scripts/train.py --mode grpo
+#   * scripts/evaluate.py --policy checkpoint
+#   * scripts/plot_curves.py (PNG rendering)
+#
+# The base requirements.txt intentionally does NOT pull these in, so the
+# HF Spaces runtime image stays small.
+#
+# Install with:
+#     pip install -r requirements.txt -r requirements-train.txt
+
+# Core HF training stack
+torch>=2.2.0
+transformers>=4.45.0
+trl>=0.11.0
+peft>=0.13.0
+accelerate>=0.34.0
+datasets>=3.0.0
+
+# Plotting + notebooks
+matplotlib>=3.9.0
+numpy>=1.26.0
+
+# Optional: Unsloth speed-up for LoRA on consumer GPUs.
+# Uncomment if you have a CUDA 12.x environment ready; Unsloth bundles its
+# own torch dependency so pinning here is risky.
+# unsloth>=2024.11.5

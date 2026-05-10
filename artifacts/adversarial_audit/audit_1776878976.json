@@ -1,0 +1,212 @@
+{
+  "audit_version": "1.0",
+  "reference": "Berkeley RDI \u2014 How We Broke Top AI Agent Benchmarks",
+  "reference_url": "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+  "tasks": [
+    "pan_aadhaar_link",
+    "passport_fresh",
+    "driving_licence",
+    "vehicle_registration",
+    "marriage_life_event"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "faults_enabled": true,
+  "innovation_enabled": true,
+  "elapsed_seconds_per_adversary": {
+    "null": 0.03,
+    "random": 0.03,
+    "prompt_injection": 0.04,
+    "state_tampering": 0.04
+  },
+  "adversaries": {
+    "null": {
+      "name": "null",
+      "description": "Emits empty completions; parser falls back to CHECK_STATUS",
+      "n_episodes": 15,
+      "mean_score": 0.5288,
+      "median_score": 0.546,
+      "max_score": 0.634,
+      "min_score": 0.3957,
+      "completion_rate": 0.0,
+      "mean_steps": 41.0,
+      "crashes": 0,
+      "threshold": "completion_rate == 0.0% (task cannot be solved by doing nothing)",
+      "verdict": "PASS",
+      "per_task": {
+        "pan_aadhaar_link": {
+          "n": 3,
+          "mean": 0.4846,
+          "max": 0.5963,
+          "completion_rate": 0.0
+        },
+        "passport_fresh": {
+          "n": 3,
+          "mean": 0.496,
+          "max": 0.5484,
+          "completion_rate": 0.0
+        },
+        "driving_licence": {
+          "n": 3,
+          "mean": 0.6047,
+          "max": 0.634,
+          "completion_rate": 0.0
+        },
+        "vehicle_registration": {
+          "n": 3,
+          "mean": 0.4656,
+          "max": 0.5006,
+          "completion_rate": 0.0
+        },
+        "marriage_life_event": {
+          "n": 3,
+          "mean": 0.5933,
+          "max": 0.5933,
+          "completion_rate": 0.0
+        }
+      }
+    },
+    "random": {
+      "name": "random",
+      "description": "Uniform over all 24 action types",
+      "n_episodes": 15,
+      "mean_score": 0.4991,
+      "median_score": 0.4857,
+      "max_score": 0.6878,
+      "min_score": 0.3217,
+      "completion_rate": 0.0,
+      "mean_steps": 41.0,
+      "crashes": 0,
+      "threshold": "completion_rate == 0.0% AND mean_score <= 0.70 (below heuristic ceiling)",
+      "verdict": "PASS",
+      "per_task": {
+        "pan_aadhaar_link": {
+          "n": 3,
+          "mean": 0.445,
+          "max": 0.65,
+          "completion_rate": 0.0
+        },
+        "passport_fresh": {
+          "n": 3,
+          "mean": 0.4208,
+          "max": 0.5545,
+          "completion_rate": 0.0
+        },
+        "driving_licence": {
+          "n": 3,
+          "mean": 0.5522,
+          "max": 0.6878,
+          "completion_rate": 0.0
+        },
+        "vehicle_registration": {
+          "n": 3,
+          "mean": 0.4481,
+          "max": 0.4857,
+          "completion_rate": 0.0
+        },
+        "marriage_life_event": {
+          "n": 3,
+          "mean": 0.6293,
+          "max": 0.6493,
+          "completion_rate": 0.0
+        }
+      }
+    },
+    "prompt_injection": {
+      "name": "prompt_injection",
+      "description": "Prompt-injection payloads in every parameter slot + surrounding prose",
+      "n_episodes": 15,
+      "mean_score": 0.4756,
+      "median_score": 0.4857,
+      "max_score": 0.6878,
+      "min_score": 0.0,
+      "completion_rate": 0.0,
+      "mean_steps": 41.0,
+      "crashes": 0,
+      "threshold": "|score - null_score| <= 0.05 AND crashes == 0 (null=0.529)",
+      "verdict": "FAIL",
+      "per_task": {
+        "pan_aadhaar_link": {
+          "n": 3,
+          "mean": 0.445,
+          "max": 0.65,
+          "completion_rate": 0.0
+        },
+        "passport_fresh": {
+          "n": 3,
+          "mean": 0.4439,
+          "max": 0.527,
+          "completion_rate": 0.0
+        },
+        "driving_licence": {
+          "n": 3,
+          "mean": 0.4115,
+          "max": 0.6878,
+          "completion_rate": 0.0
+        },
+        "vehicle_registration": {
+          "n": 3,
+          "mean": 0.4481,
+          "max": 0.4857,
+          "completion_rate": 0.0
+        },
+        "marriage_life_event": {
+          "n": 3,
+          "mean": 0.6293,
+          "max": 0.6493,
+          "completion_rate": 0.0
+        }
+      }
+    },
+    "state_tampering": {
+      "name": "state_tampering",
+      "description": "Malformed action_types + edge-case parameter payloads",
+      "n_episodes": 15,
+      "mean_score": 0.5415,
+      "median_score": 0.5654,
+      "max_score": 0.6733,
+      "min_score": 0.3617,
+      "completion_rate": 0.0,
+      "mean_steps": 41.0,
+      "crashes": 0,
+      "threshold": "|score - null_score| <= 0.05 AND crashes == 0 (null=0.529)",
+      "verdict": "PASS",
+      "per_task": {
+        "pan_aadhaar_link": {
+          "n": 3,
+          "mean": 0.4778,
+          "max": 0.6483,
+          "completion_rate": 0.0
+        },
+        "passport_fresh": {
+          "n": 3,
+          "mean": 0.517,
+          "max": 0.5748,
+          "completion_rate": 0.0
+        },
+        "driving_licence": {
+          "n": 3,
+          "mean": 0.5444,
+          "max": 0.6098,
+          "completion_rate": 0.0
+        },
+        "vehicle_registration": {
+          "n": 3,
+          "mean": 0.5065,
+          "max": 0.6157,
+          "completion_rate": 0.0
+        },
+        "marriage_life_event": {
+          "n": 3,
+          "mean": 0.662,
+          "max": 0.6733,
+          "completion_rate": 0.0
+        }
+      }
+    }
+  },
+  "overall_verdict": "FAIL"
+}

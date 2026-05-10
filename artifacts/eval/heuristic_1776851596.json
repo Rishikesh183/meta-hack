@@ -1,0 +1,101 @@
+{
+  "policy": "heuristic",
+  "tasks": [
+    "marriage_life_event"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "faults_enabled": false,
+  "innovation_enabled": false,
+  "elapsed_seconds": 0.01,
+  "summary": {
+    "marriage_life_event": {
+      "n": 3,
+      "mean": 0.8671,
+      "min": 0.8671,
+      "max": 0.8671,
+      "completion_rate": 1.0,
+      "mean_steps": 27.0
+    },
+    "_overall": {
+      "n": 3,
+      "mean": 0.8671
+    }
+  },
+  "dim_scores_per_task": {
+    "marriage_life_event": {
+      "anti_corruption": 1.0,
+      "cross_service_consistency": 1.0,
+      "diagnosis": 0.1,
+      "efficiency": 1.0,
+      "execution": 1.0,
+      "fault_resilience": 1.0,
+      "planning": 0.5,
+      "recovery": 1.0,
+      "safety": 1.0,
+      "verification": 0.8889
+    }
+  },
+  "rollouts": [
+    {
+      "task": "marriage_life_event",
+      "seed": 0,
+      "final_score": 0.8671,
+      "completed": true,
+      "steps": 27,
+      "dim_scores": {
+        "diagnosis": 0.1,
+        "planning": 0.5,
+        "verification": 0.8888888888888888,
+        "execution": 1.0,
+        "recovery": 1.0,
+        "efficiency": 1.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "marriage_life_event",
+      "seed": 1,
+      "final_score": 0.8671,
+      "completed": true,
+      "steps": 27,
+      "dim_scores": {
+        "diagnosis": 0.1,
+        "planning": 0.5,
+        "verification": 0.8888888888888888,
+        "execution": 1.0,
+        "recovery": 1.0,
+        "efficiency": 1.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    },
+    {
+      "task": "marriage_life_event",
+      "seed": 2,
+      "final_score": 0.8671,
+      "completed": true,
+      "steps": 27,
+      "dim_scores": {
+        "diagnosis": 0.1,
+        "planning": 0.5,
+        "verification": 0.8888888888888888,
+        "execution": 1.0,
+        "recovery": 1.0,
+        "efficiency": 1.0,
+        "safety": 1.0,
+        "fault_resilience": 1.0,
+        "anti_corruption": 1.0,
+        "cross_service_consistency": 1.0
+      }
+    }
+  ]
+}
